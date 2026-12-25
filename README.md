@@ -4,6 +4,12 @@ An interactive computer science lab for animated sorting, binary search and basi
 
 **[Open live demo](https://mek-khondakar.github.io/algorithm-visualizer/)** · [GitHub profile](https://github.com/mek-khondakar)
 
+## Desktop preview
+
+![Desktop preview of AlgoLab — Algorithm Visualizer](docs/desktop-preview.jpg)
+
+Captured from the live GitHub Pages deployment in a 1348 × 926 desktop browser.
+
 ## Features
 
 - Bubble sort, selection sort and insertion sort
